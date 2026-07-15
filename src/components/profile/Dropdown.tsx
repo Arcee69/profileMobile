@@ -1,19 +1,14 @@
 import { colors } from "@/src/styles/global";
-import {
-    Poppins_500Medium,
-    Poppins_700Bold,
-    useFonts,
-} from "@expo-google-fonts/poppins";
 import { Ionicons } from "@expo/vector-icons";
 import type { JSX } from "react";
 import {
-    FlatList,
-    Modal,
-    Platform,
-    Pressable,
-    StyleSheet,
-    Text,
-    View,
+  FlatList,
+  Modal,
+  Platform,
+  Pressable,
+  StyleSheet,
+  Text,
+  View,
 } from "react-native";
 
 type DropdownProps = {
@@ -41,15 +36,6 @@ export default function Dropdown({
   onOpen,
   onClose,
 }: DropdownProps) {
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-    Poppins_700Bold,
-  });
-
-  if (!fontsLoaded) {
-    return null;
-  }
-
   return (
     <>
       <Pressable onPress={onOpen} style={styles.selectBox}>

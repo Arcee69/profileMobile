@@ -1,9 +1,3 @@
-import {
-  Poppins_500Medium,
-  Poppins_600SemiBold,
-  Poppins_700Bold,
-  useFonts,
-} from "@expo-google-fonts/poppins";
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useState } from "react";
@@ -69,14 +63,6 @@ function LanguageRow({
 export default function Language() {
   const router = useRouter();
   const [selectedLanguage, setSelectedLanguage] = useState("en-UK");
-
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-    Poppins_700Bold,
-    Poppins_600SemiBold,
-  });
-
-  if (!fontsLoaded) return null;
 
   return (
     <ScrollView

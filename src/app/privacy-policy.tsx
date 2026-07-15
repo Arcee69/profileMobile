@@ -1,11 +1,4 @@
-import {
-  Poppins_500Medium,
-  Poppins_600SemiBold,
-  Poppins_700Bold,
-} from "@expo-google-fonts/poppins";
-import { Roboto_400Regular } from "@expo-google-fonts/roboto";
 import { Ionicons } from "@expo/vector-icons";
-import { useFonts } from "expo-font";
 import { useRouter } from "expo-router";
 import {
   Platform,
@@ -19,15 +12,6 @@ import { colors } from "../styles/global";
 
 export default function PrivacyPolicy() {
   const router = useRouter();
-
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-    Poppins_700Bold,
-    Poppins_600SemiBold,
-    Roboto_400Regular,
-  });
-
-  if (!fontsLoaded) return null;
 
   return (
     <ScrollView

@@ -1,8 +1,3 @@
-import {
-  Poppins_500Medium,
-  Poppins_700Bold,
-  useFonts,
-} from "@expo-google-fonts/poppins";
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useState } from "react";
@@ -52,10 +47,6 @@ const GENDERS = [
 
 export default function EditProfile() {
   const router = useRouter();
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-    Poppins_700Bold,
-  });
 
   const [fullName, setFullName] = useState("Puerto Rico");
   const [nickname, setNickname] = useState("puerto_rico");
@@ -67,8 +58,6 @@ export default function EditProfile() {
 
   const [countryPickerVisible, setCountryPickerVisible] = useState(false);
   const [genderPickerVisible, setGenderPickerVisible] = useState(false);
-
-  if (!fontsLoaded) return null;
 
   const handleSubmit = () => {
     if (!fullName.trim() || !email.trim()) {

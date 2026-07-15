@@ -1,9 +1,3 @@
-import {
-  Poppins_500Medium,
-  Poppins_600SemiBold,
-  Poppins_700Bold,
-  useFonts,
-} from "@expo-google-fonts/poppins";
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { useState } from "react";
@@ -33,12 +27,6 @@ type ToggleKey =
 export default function Notifications() {
   const router = useRouter();
 
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-    Poppins_700Bold,
-    Poppins_600SemiBold,
-  });
-
   const [toggles, setToggles] = useState<Record<ToggleKey, boolean>>({
     generalNotification: true,
     sound: false,
@@ -55,8 +43,6 @@ export default function Notifications() {
   const toggleSwitch = (key: ToggleKey) => {
     setToggles((prev) => ({ ...prev, [key]: !prev[key] }));
   };
-
-  if (!fontsLoaded) return null;
 
   const renderRow = (label: string, key: ToggleKey) => (
     <View style={styles.row} key={key}>

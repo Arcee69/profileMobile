@@ -1,4 +1,3 @@
-import { Poppins_500Medium, useFonts } from "@expo-google-fonts/poppins";
 import {
   AntDesign,
   Feather,
@@ -43,14 +42,6 @@ export const ProfileMenuOption = ({
   onPress,
 }: ProfileMenuOptionProps) => {
   const iconBg = iconBgMap[iconName] || "#e6e6e6";
-
-  const [fontsLoaded] = useFonts({
-    Poppins_500Medium,
-  });
-
-  if (!fontsLoaded) {
-    return null; // or a loading indicator
-  }
 
   const IconComponent =
     iconFamily === "Ionicons"

@@ -1,4 +1,3 @@
-import { Poppins_600SemiBold, useFonts } from "@expo-google-fonts/poppins";
 import { Ionicons } from "@expo/vector-icons";
 import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 import { colors } from "../../styles/global";
@@ -14,14 +13,6 @@ export const ProfileHeader = ({
   name,
   onEditAvatar,
 }: ProfileHeaderProps) => {
-  const [fontsLoaded] = useFonts({
-    Poppins_600SemiBold,
-  });
-
-  if (!fontsLoaded) {
-    return null; // or a loading indicator
-  }
-
   return (
     <View style={styles.container}>
       <View style={styles.topBar}>
